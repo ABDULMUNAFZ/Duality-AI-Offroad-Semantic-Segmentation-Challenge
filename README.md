@@ -385,17 +385,6 @@ greensight-ai/
     └── *.pth
 ```
 
----
-
-## 🤝 Team
-
-Built for **Hack For Green Bharat 2024** — Sustainable Solutions for a Better Tomorrow
-
-| Role | Name |
-|---|---|
-| AI/ML Engineer | [Your Name] |
-| Team | [Team Name] |
-| Date | [Hackathon Date] |
 
 ---
 
