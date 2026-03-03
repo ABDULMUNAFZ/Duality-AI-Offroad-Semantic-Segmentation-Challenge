@@ -21,7 +21,7 @@ Trains in under 5 minutes. Deploys on any GPU. Scores 0.50–0.60+ mIoU in just 
 
 GreenSight AI is a deep learning pipeline that analyses field photographs to classify terrain into **10 environmental categories** in real-time — enabling instant, data-driven forest health decisions.
 
-Built for the **Hack For Green Bharat 2024** hackathon, this project addresses the critical gap in Indian forest monitoring: no affordable, real-time, ground-level terrain intelligence exists for forest rangers, environmental agencies, or conservation NGOs.
+Built for the **Hack For Green Bharat 2026** hackathon, this project addresses the critical gap in Indian forest monitoring: no affordable, real-time, ground-level terrain intelligence exists for forest rangers, environmental agencies, or conservation NGOs.
 
 ### The Problem
 
