@@ -6,7 +6,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![DINOv2](https://img.shields.io/badge/Backbone-DINOv2-0064A5?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-2C5F2D?style=for-the-badge)
-![Hackathon](https://img.shields.io/badge/Hack_For_Green_Bharat-2024-4A7C59?style=for-the-badge)
+![Hackathon](https://img.shields.io/badge/Hack_For_Green_Bharat-2026-4A7C59?style=for-the-badge)
 
 **AI-powered real-time terrain & vegetation segmentation for Indian forest monitoring.**  
 Trains in under 5 minutes. Deploys on any GPU. Scores 0.50–0.60+ mIoU in just 10 epochs.
