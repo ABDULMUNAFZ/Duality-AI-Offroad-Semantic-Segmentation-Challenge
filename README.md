@@ -40,30 +40,28 @@ A smartphone or drone captures a photo of any forest area. GreenSight AI instant
 
 | Metric | Value |
 |---|---|
-| Best Val mIoU (EMA, single-scale) | **0.48 – 0.54** |
-| Best Val mIoU (TTA: 3 scales × 2 flips) | **0.52 – 0.58** |
-| Best Val mIoU (Top-3 ensemble) | **0.54 – 0.60+** |
-| Training time (RTX 3060+) | **< 5 minutes** |
-| Epochs | **10 exactly** |
-| Training samples | 2,857 |
-| Validation samples | 317 |
+| Best Val mIoU (Epoch 21) | **0.2638** |
+| Best Val Dice (Epoch 21) | **0.4060** |
+| Best Val Accuracy (Epoch 21) | **0.6680** |
+| Lowest Val Loss (Epoch 21) | **1.6453** |
+| Final Val mIoU | **0.2591** |
+| Final Val Dice | **0.4006** |
+| Final Val Accuracy | **0.6661** |
+| Training time | **~25 epochs** |
+| Epochs | **25** |
 
-### Per-Class IoU (10 Terrain Classes)
+### Training Curve Summary
 
-| Class | Description | Typical IoU |
-|---|---|---|
-| 0 Background | Non-terrain area | 0.70+ |
-| 1 Trees | Standing forest canopy | 0.65+ |
-| 2 Lush Bushes | Dense green undergrowth | 0.55+ |
-| 3 Dry Grass | Dried/seasonal grass | 0.50+ |
-| 4 Dry Bushes | Dried shrubs & brush | 0.45+ |
-| 5 Ground Clutter | Mixed debris, leaves | 0.40+ |
-| 6 Logs | Fallen/cut wood | 0.35+ |
-| 7 Rocks | Stone & rocky terrain | 0.38+ |
-| 8 Landscape | Open/panoramic view | 0.60+ |
-| 9 Sky | Sky region | 0.80+ |
+| Epoch | Train Loss | Val Loss | Train IoU | Val IoU | Train Dice | Val Dice |
+|---|---|---|---|---|---|---|
+| 1  | 1.9382 | 1.8593 | 0.2382 | 0.2061 | 0.3320 | 0.3409 |
+| 5  | 1.7564 | 1.7460 | 0.2727 | 0.2339 | 0.3738 | 0.3702 |
+| 10 | 1.6989 | 1.7033 | 0.2819 | 0.2421 | 0.3835 | 0.3816 |
+| 15 | 1.6646 | 1.6771 | 0.2945 | 0.2528 | 0.4004 | 0.3902 |
+| 21 ⭐ | 1.6369 | **1.6453** | 0.3042 | **0.2638** | 0.4119 | **0.4060** |
+| 25 | 1.6329 | 1.6518 | 0.3057 | 0.2591 | 0.4131 | 0.4006 |
 
----
+> ⭐ Best checkpoint saved at Epoch 21.
 
 ## 🚀 Setup
 
